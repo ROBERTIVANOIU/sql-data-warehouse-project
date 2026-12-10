@@ -1,10 +1,9 @@
 # Data Warehouse and Analytics Project
-
-Welcome to the **Data Warehouse and Analytics Project** repository! 🚀  
+  
 This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights and is designed as a portfolio project
 
 ---
-## 🏗️ Data Architecture
+##  Data Architecture
 
 The data architecture for this project follows Medallion Architecture **Bronze**, **Silver**, and **Gold** layers:
 
@@ -13,7 +12,7 @@ The data architecture for this project follows Medallion Architecture **Bronze**
 3. **Gold Layer**: Houses business-ready data modeled into a star schema required for reporting and analytics.
 
 ---
-## 📖 Project Overview
+##  Project Overview
 
 This project involves:
 
@@ -25,7 +24,7 @@ This project involves:
 
 ---
 
-## 🚀 Project Requirements
+##  Project Requirements
 
 ### Building the Data Warehouse 
 
